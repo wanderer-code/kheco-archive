@@ -1,0 +1,41 @@
+.card {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.link {
+  display: block;
+  padding: var(--space-md) 0;
+}
+
+.overtitle {
+  font-size: 0.8rem;
+  color: var(--accent-color);
+  margin-bottom: var(--space-xs);
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin-bottom: var(--space-xs);
+}
+
+.lead {
+  color: var(--text-secondary);
+  line-height: var(--line-height);
+  margin-bottom: var(--space-sm);
+  text-align: justify;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.name {
+  color: var(--text-primary);
+  font-weight: 700;
+}

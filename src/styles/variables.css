@@ -1,0 +1,17 @@
+:root {
+  /* Colors - Traditional/Muted Palette */
+  --bg-color: #fdfdfb;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555555;
+  --border-color: #e0e0e0;
+  --accent-color: #8b0000; /* Deep red for traditional feel */
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+
+  /* Typography */
+  --font-family: "Vazirmatn", system-ui, sans-serif;
+  --line-height: 1.6;
+}
